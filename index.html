@@ -18,14 +18,20 @@
     </header>
     <main>
         <div class="container">
-            <h3>Titles</h3>
-            Title: <input type="text" id="inputTitle">
-            Year: <input type="text" id="inputYear">
-            Actors: <input type="text" id="inputActor">
-            
-            <button onclick="addMovie()">Add</button>
-            <ul id="movieList"></ul>
-            <button onclick="removeSelectedChildren()">Remove</button> 
+            <div class="row">
+                <div class="column">
+                    <h3>Movie List</h3>
+                    <ul id="movieList"></ul>
+                    <button onclick="removeSelectedChildren()">Remove</button> 
+                </div>                
+                <div class="column">
+                    <h3>Titles</h3>
+                    Title: <input type="text" id="inputTitle">
+                    Year: <input type="text" id="inputYear">
+                    Actors: <input type="text" id="inputActor">
+                    <button onclick="addMovie()">Add</button>
+                </div>
+            </div>
         </div>
     </main>
     <footer>
