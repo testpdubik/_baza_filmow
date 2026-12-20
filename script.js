@@ -6,7 +6,12 @@ function addMovie() {
     if (movieTitle && movieYear && movieActors) {
         const movieList = document.getElementById("movieList");
         const listItem = document.createElement("li");
-        listItem.innerHTML = "<input type='checkbox'> " + movieTitle + " (" + movieYear + ") - " + movieActors;
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+
+        const movieDetails = document.createTextNode(" " + movieTitle + " (" + movieYear + ") - " + movieActors);
+        listItem.appendChild(checkbox);
+        listItem.appendChild(movieDetails);
         movieList.appendChild(listItem);
     }
     document.getElementById("inputTitle").value = "";
@@ -16,9 +21,7 @@ function addMovie() {
 
 function removeSelectedChildren() {
     var checkedBoxes = document.querySelectorAll("input[type='checkbox']:checked");
-    console.log(checkedBoxes)
-    for (var i = 0; i < checkedBoxes.length; i++) {
-        document.getElementById("movieList").removeChild(checkedBoxes[i].parentNode);
-        console.log(checkedBoxes[i])
+    for (var i = checkedBoxes.length - 1; i >= 0; i--) {
+        checkedBoxes[i].parentNode.remove();
     }
 }
