@@ -2,14 +2,20 @@
 <html lang="en">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">    
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" 
+/>
 <link rel="stylesheet" href="style.css">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My favourite Christmas movies to watch</title>
 </head>
+
 <body>
     <header>
         <div class="container">
@@ -20,16 +26,16 @@
         <div class="container">
             <div class="row">
                 <div class="column">
-                    <h3>Movie List</h3>
+                    <h3><i class="fa-solid fa-video-camera"></i> Movie List </h3>
                     <ul id="movieList"></ul>
-                    <button onclick="removeSelectedChildren()">Remove</button> 
-                </div>                
+                    <button onclick="removeSelectedChildren()"><i class="fa-solid fa-trash"></i> Remove</button>
+                </div>
                 <div class="column">
-                    <h3>Titles</h3>
+                    <h3><i class="fa-solid fa-file-circle-plus"></i> Titles</h3>
                     Title: <input type="text" id="inputTitle">
                     Year: <input type="text" id="inputYear">
                     Actors: <input type="text" id="inputActor">
-                    <button onclick="addMovie()">Add</button>
+                    <button onclick="addMovie()"><i class="fa-solid fa-file-circle-plus"></i>  Add</button>
                 </div>
             </div>
         </div>
@@ -41,4 +47,5 @@
     </footer>
     <script src="script.js"></script>
 </body>
+
 </html>
