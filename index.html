@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My favourite Christmas movies to watch</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>My favourite Christmas movies to watch</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h3>Titles</h3>
+            Title: <input type="text" id="inputTitle">
+            Year: <input type="text" id="inputYear">
+            Actors: <input type="text" id="inputActor">
+            
+            <button onclick="addMovie()">Add</button>
+            <ul id="movieList"></ul>
+            <button onclick="removeSelectedChildren()">Remove</button> 
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 my Christmas movie database</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
